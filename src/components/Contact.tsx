@@ -28,13 +28,13 @@ const Contact = () => {
     {
       icon: Github,
       label: 'GitHub',
-      href: 'https://github.com/manasvivongur',
-      username: '@manasvivongur',
+      href: 'https://github.com/sviii09',
+      username: '@sviii09',
     },
     {
       icon: Linkedin,
       label: 'LinkedIn',
-      href: 'https://linkedin.com/in/manasvi-vongur',
+      href: 'https://www.linkedin.com/in/manasvi-vongur-530066296/',
       username: 'Manasvi Vongur',
     },
   ];

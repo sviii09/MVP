@@ -64,7 +64,7 @@ const Hero = () => {
           {/* Social Links */}
           <div className="flex gap-6 justify-center">
             <a
-              href="https://github.com/manasvivongur"
+              href="https://github.com/sviii09"
               target="_blank"
               rel="noopener noreferrer"
               className="text-primary-foreground hover:text-warm transition-all hover:scale-110"
@@ -72,7 +72,7 @@ const Hero = () => {
               <Github size={28} />
             </a>
             <a
-              href="https://linkedin.com/in/manasvi-vongur"
+              href="https://www.linkedin.com/in/manasvi-vongur-530066296/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-primary-foreground hover:text-warm transition-all hover:scale-110"

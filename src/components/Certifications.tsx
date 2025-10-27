@@ -8,12 +8,13 @@ const Certifications = () => {
     { name: 'GitHub Foundations', provider: 'GitHub', category: 'Development' },
     { name: 'MongoDB Associate Developer', provider: 'MongoDB', category: 'Database' },
     { name: 'AWS Cloud Foundations', provider: 'AWS', category: 'Cloud' },
+    { name: 'Automation Anywhere Advanced', provider: 'Automation Anywhere', category: 'Automation' },
     { name: 'Full Stack Python Java', provider: 'Udemy', category: 'Development' },
     { name: 'SQL Fundamentals', provider: 'Great Learning', category: 'Database' },
     { name: 'Prompt Engineering', provider: 'Coursera', category: 'AI' },
   ];
 
-  const categories = ['All', 'Security', 'Development', 'Database', 'Cloud', 'AI'];
+  const categories = ['All', 'Security', 'Development', 'Database', 'Cloud', 'Automation', 'AI'];
   const [selectedCategory, setSelectedCategory] = useState('All');
 
   const filteredCerts =
